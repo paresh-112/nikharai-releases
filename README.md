@@ -1,8 +1,19 @@
 # NikharAI for macOS
 
-Select a rough prompt in any app, press a shortcut, and NikharAI rewrites it into a clear, structured
-English instruction for an AI coding agent. It understands Hindi, Gujarati and English, also mixed together.
-A small model runs on your Mac, so your text never leaves it.
+Select text in any app and NikharAI helps you with it, in Hindi, Gujarati, English or any mix of them:
+
+- **Coding agent prompts:** a rough Hinglish or Gujarati note becomes a clear English instruction for Claude
+  Code, Cursor, Codex or GitHub Copilot.
+- **Suggestions and grammar check:** your English checked the moment you select it, with three ways to say it.
+- **Ask NikharAI:** ask anything about the selected text in your own words.
+- **Reply:** answer a chat or an email from what you type in your own language, in any of six tones.
+- **Images and screenshots:** copy a screenshot with ⌃⇧⌘4 and ask about it.
+- **Meaning:** any word or paragraph explained in simple English and your language.
+
+A small model runs on your Mac, so your text and images never leave it.
+
+Website and guide: **https://pareshprajapati.netlify.app/nikharai/** · Designed and built by
+[Paresh Prajapati](https://pareshprajapati.netlify.app/).
 
 This repository only holds the downloads.
 
@@ -17,7 +28,7 @@ Each release lists what changed and includes a `.sha256` file you can use to che
 - A Mac with Apple silicon (M1 or later)
 - macOS 14 Sonoma or later
 - 8 GB of memory
-- About 3 GB of free disk space for the model, downloaded once
+- About 3 GB of free disk space for the model, downloaded once (about 560 MB more to ask about images)
 
 No account, no API key and no subscription.
 
