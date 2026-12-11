@@ -4,7 +4,7 @@ Select text in any app and NikharAI helps you with it, in Hindi, Gujarati, Engli
 
 - **Coding agent prompts:** a rough Hinglish or Gujarati note becomes a clear English instruction for Claude
   Code, Cursor, Codex or GitHub Copilot.
-- **Suggestions and grammar check:** your English checked the moment you select it, with three ways to say it.
+- **Suggestions and grammar check:** your English checked with one click or Tab, with three ways to say it.
 - **Ask NikharAI:** ask anything about the selected text in your own words.
 - **Reply:** answer a chat or an email from what you type in your own language, in any of six tones.
 - **Images and screenshots:** copy a screenshot with ⌃⇧⌘4 and ask about it.
@@ -21,7 +21,11 @@ This repository only holds the downloads.
 
 **[Download NikharAI.dmg](https://github.com/paresh-112/nikharai-releases/releases/latest/download/NikharAI.dmg)** (newest version)
 
-Each release lists what changed and includes a `.sha256` file you can use to check the download.
+Each release lists what changed and includes a `.sha256` file. To check a download, save both files to
+Downloads and run `cd ~/Downloads && shasum -a 256 -c NikharAI.dmg.sha256` in Terminal: it should say `OK`.
+
+**Using a version before 0.11.0? Update now.** In those versions, a web page open in your browser could read
+NikharAI's local model server, including your last text. See [SECURITY.md](SECURITY.md).
 
 ## Requirements
 
@@ -40,3 +44,8 @@ No account, no API key and no subscription.
    to the message about NikharAI, and confirm. You do this once for each version.
 3. NikharAI appears in the menu bar and opens its setup window. Allow **Accessibility** there, so it can
    read the text you select and put the result back. Allow it again after each update.
+
+## Security
+
+Found a security problem? Please report it privately: **Security › Report a vulnerability** on this
+repository. Details in [SECURITY.md](SECURITY.md).
