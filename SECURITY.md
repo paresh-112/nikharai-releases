@@ -27,6 +27,7 @@ NikharAI knows, and its web page and state endpoint are turned off.
 ## What NikharAI does with your text
 
 Your text, images and settings stay on your Mac: the model runs locally, and NikharAI connects to the
-internet only to download the models you choose from Hugging Face. Where an app doesn't show its selection
+internet only to download the models you choose from Hugging Face and, from 0.11.1, to read the newest
+version number from this repository's public release list once a day (turn it off in the menu). Where an app doesn't show its selection
 to macOS, NikharAI briefly uses the clipboard to copy it and then puts your clipboard back; clipboard
 history apps may see that moment.
