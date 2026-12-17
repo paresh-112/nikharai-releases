@@ -45,6 +45,10 @@ No account, no API key and no subscription.
 3. NikharAI appears in the menu bar and opens its setup window. Allow **Accessibility** there, so it can
    read the text you select and put the result back. Allow it again after each update.
 
+From 0.11.1, NikharAI tells you when a new version is out: once a day it reads the newest version number from
+this repository's release list, shows a notification and adds **Update Available** to its menu. Nothing about
+you or your text is sent; turn it off with **Check for Updates Daily** in the menu.
+
 ## Security
 
 Found a security problem? Please report it privately: **Security › Report a vulnerability** on this
