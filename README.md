@@ -43,7 +43,10 @@ No account, no API key and no subscription.
    the app: click **Done**. Then open **System Settings › Privacy & Security**, click **Open Anyway** next
    to the message about NikharAI, and confirm. You do this once for each version.
 3. NikharAI appears in the menu bar and opens its setup window. Allow **Accessibility** there, so it can
-   read the text you select and put the result back. Allow it again after each update.
+   read the text you select and put the result back. From 0.11.2 on, updates keep this permission (every
+   release is signed with the same certificate); coming from 0.11.1 or earlier, allow it once more.
+4. NikharAI turns on **Open at Login** the first time it runs from Applications, so it starts after every
+   restart. Turn it off in its menu if you'd rather open it yourself.
 
 From 0.11.1, NikharAI tells you when a new version is out: once a day it reads the newest version number from
 this repository's release list, shows a notification and adds **Update Available** to its menu. Nothing about
