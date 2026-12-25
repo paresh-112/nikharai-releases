@@ -22,8 +22,8 @@ This repository only holds the downloads.
 | System | Download | Version |
 |---|---|---|
 | Mac | **[NikharAI.dmg](https://github.com/paresh-112/nikharai-releases/releases/latest/download/NikharAI.dmg)** | the newest |
-| Windows | **[NikharAI-Setup.exe](https://github.com/paresh-112/nikharai-releases/releases/download/desktop-v0.1.0/NikharAI-Setup.exe)** | 0.1.0, beta |
-| Ubuntu | **[NikharAI_amd64.deb](https://github.com/paresh-112/nikharai-releases/releases/download/desktop-v0.1.0/NikharAI_amd64.deb)** | 0.1.0, beta |
+| Windows | **[NikharAI-Setup.exe](https://github.com/paresh-112/nikharai-releases/releases/download/desktop-v0.1.1/NikharAI-Setup.exe)** | 0.1.1, beta |
+| Ubuntu | **[NikharAI_amd64.deb](https://github.com/paresh-112/nikharai-releases/releases/download/desktop-v0.1.1/NikharAI_amd64.deb)** | 0.1.1, beta |
 
 The Mac app and the Windows and Ubuntu app have their own version numbers. Releases for Windows and Ubuntu are tagged
 `desktop-v…` and marked as pre-releases; "Latest" is always the Mac app.
